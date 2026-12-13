@@ -15,6 +15,10 @@
 A Rust based DNS client, server, and resolver, built to be safe and secure from the
 ground up.
 
+> **Before deploying this fork.** Use this fork at your own risk. We recommend
+> testing it in a staging environment that mirrors production. Check DNS
+> responses, access controls and failure handling with your configuration.
+
 This repo consists of multiple crates:
 
 | Library         | Description                                                                                                                                                                                                                                                                                                                      |
